@@ -6,6 +6,7 @@ icon: material/clock-digital
 [:material-google-spreadsheet: Schematic](https://github.com/betz-engineering/ui_board_1u/blob/main/pics/ui_board_1u.pdf){ .md-button }
 [:material-layers-triple-outline: Design files](https://github.com/betz-engineering/ui_board_1u){ .md-button }
 [:material-file: 3D model](pics/ui_board_1u.step.zip){ .md-button }
+[:simple-python: Software](https://github.com/betz-engineering/py_ui_board/){ .md-button }
 
 A versatile User Interface (UI) for 1U systems
 
